@@ -1,0 +1,2548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EASYRIDE – Car Rental in Berhampur, Odisha</title>
+  <meta name="description"
+    content="Book a car in Berhampur, Odisha in one minute on WhatsApp. Airport transfers, outstation, sightseeing and family trips.">
+  <meta name="theme-color" content="#060913" id="tc">
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet">
+  <script>
+    /* Apply saved theme, text size & language before first paint */
+    (function () {
+      var g = function (k) { try { return localStorage.getItem(k) } catch (e) { } }, r = document.documentElement;
+      r.dataset.theme = g('er-t') || (matchMedia('(prefers-color-scheme:light)').matches ? 'light' : 'dark');
+      var f = +(g('er-f') || 87.5);
+      r.style.fontSize = Math.min(125, Math.max(87.5, f)) + '%';
+      r.lang = g('er-l') === 'or' ? 'or' : 'en';
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #f4f7fc;
+      --bg2: #eaf0fa;
+      --glass: rgba(255, 255, 255, .78);
+      --glass-hi: rgba(255, 255, 255, .94);
+      --field: rgba(241, 245, 252, .9);
+      --tx: #090f1f;
+      --mu: #4b5a74;
+      --ln: rgba(15, 23, 42, .11);
+      --ln-hi: rgba(37, 99, 235, .42);
+      --ac: #1d4ed8;
+      --pri: #2563eb;
+      --prit: #ffffff;
+      --hot: #f97316;
+      --hot-soft: rgba(249, 115, 22, .13);
+      --ink: #090d16;
+      --wa: #0b7a3c;
+      --wat: #ffffff;
+      --soft: rgba(37, 99, 235, .08);
+      --glow-a: rgba(37, 99, 235, .15);
+      --glow-b: rgba(249, 115, 22, .12);
+      --spec: inset 0 1px 0 rgba(255, 255, 255, .85);
+      --sh: 0 8px 30px rgba(15, 23, 42, .07);
+      --sh-lg: 0 18px 46px rgba(15, 23, 42, .12);
+      --grid: rgba(15, 23, 42, .045);
+      --shim: rgba(255, 255, 255, .75);
+    }
+
+    [data-theme=dark] {
+      --bg: #050812;
+      --bg2: #0b1122;
+      --glass: rgba(15, 23, 42, .66);
+      --glass-hi: rgba(21, 31, 56, .88);
+      --field: rgba(7, 12, 26, .82);
+      --tx: #f1f5f9;
+      --mu: #99a8c2;
+      --ln: rgba(148, 163, 184, .15);
+      --ln-hi: rgba(96, 165, 250, .55);
+      --ac: #60a5fa;
+      --pri: #2563eb;
+      --prit: #ffffff;
+      --hot: #ff7a1f;
+      --hot-soft: rgba(255, 122, 31, .15);
+      --ink: #070b14;
+      --wa: #22c55e;
+      --wat: #031b0c;
+      --soft: rgba(96, 165, 250, .11);
+      --glow-a: rgba(37, 99, 235, .26);
+      --glow-b: rgba(255, 122, 31, .18);
+      --spec: inset 0 1px 0 rgba(255, 255, 255, .08);
+      --sh: 0 10px 34px rgba(0, 0, 0, .42);
+      --sh-lg: 0 22px 54px rgba(0, 0, 0, .6);
+      --grid: rgba(148, 163, 184, .06);
+      --shim: rgba(255, 255, 255, .09);
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5.4rem
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important
+      }
+    }
+
+    body {
+      margin: 0;
+      padding-bottom: 5.2rem;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(65rem 38rem at 10% -6%, var(--glow-a), transparent 58%),
+        radial-gradient(50rem 32rem at 94% 6%, var(--glow-b), transparent 55%),
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+      background-attachment: scroll;
+      color: var(--tx);
+      font: .94rem/1.55 "Plus Jakarta Sans", "Noto Sans Oriya", system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html[lang=or] body {
+      line-height: 1.72
+    }
+
+    @media(min-width:960px) {
+      body {
+        font-size: .98rem
+      }
+    }
+
+    a {
+      color: inherit
+    }
+
+    :focus-visible {
+      outline: 2.5px solid var(--ac);
+      outline-offset: 2px
+    }
+
+    .wrap {
+      width: min(1080px, 100% - 1.4rem);
+      margin: auto
+    }
+
+    @media(min-width:640px) {
+      .wrap {
+        width: min(1080px, 100% - 2.4rem)
+      }
+    }
+
+    h1,
+    h2,
+    h3,
+    .num {
+      font-family: "Space Grotesk", "Plus Jakarta Sans", "Noto Sans Oriya", sans-serif;
+      letter-spacing: -.025em;
+      margin: 0;
+      line-height: 1.14
+    }
+
+    .num {
+      font-variant-numeric: tabular-nums
+    }
+
+    h2 {
+      font-size: clamp(1.45rem, 3.4vw, 2rem);
+      margin-bottom: .35rem
+    }
+
+    .mu {
+      color: var(--mu)
+    }
+
+    section {
+      padding: 2.3rem 0;
+      position: relative
+    }
+
+    @media(min-width:960px) {
+      section {
+        padding: 3.4rem 0
+      }
+    }
+
+    /* section kicker */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      font-size: .76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--ac);
+      margin-bottom: .45rem;
+    }
+
+    .kicker::before {
+      content: "";
+      width: 1.1rem;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--pri), var(--hot))
+    }
+
+    /* glass surface + subtle desktop spotlight */
+    .glass {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--ln);
+      box-shadow: var(--spec), var(--sh);
+      position: relative;
+    }
+
+    .spot {
+      overflow: hidden
+    }
+
+    .spot::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(24rem circle at var(--mx, 50%) var(--my, 50%), var(--soft), transparent 60%);
+      transition: opacity .3s ease;
+    }
+
+    @media(hover:hover) {
+      .spot:hover::before {
+        opacity: 1
+      }
+    }
+
+    /* scroll reveal + animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .55s cubic-bezier(.22, 1, .36, 1), transform .55s cubic-bezier(.22, 1, .36, 1)
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none
+    }
+
+    @keyframes shimmer {
+      0% {
+        transform: translateX(-100%)
+      }
+
+      100% {
+        transform: translateX(100%)
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1
+      }
+
+      50% {
+        transform: scale(1.65);
+        opacity: .3
+      }
+    }
+
+    @keyframes pop {
+      0% {
+        transform: scale(.985);
+        opacity: .6
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1
+      }
+    }
+
+    .pop {
+      animation: pop .26s ease
+    }
+
+    /* buttons */
+    .btn,
+    .ib,
+    .chip,
+    .nav a,
+    .qbtn,
+    .swap-btn {
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      color: var(--tx)
+    }
+
+    .btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .48rem;
+      min-height: 2.85rem;
+      padding: .52rem 1.2rem;
+      border: 1px solid var(--ln);
+      border-radius: .85rem;
+      background: var(--glass-hi);
+      font-size: .93rem;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: var(--spec);
+      transition: transform .18s cubic-bezier(.22, 1, .36, 1), box-shadow .2s ease, border-color .18s ease, background-color .18s ease;
+    }
+
+    @media(min-width:960px) {
+      .btn {
+        min-height: 2.95rem;
+        padding: .55rem 1.3rem
+      }
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--sh-lg);
+      border-color: var(--ln-hi)
+    }
+
+    .btn:active {
+      transform: translateY(0)
+    }
+
+    .btn.p {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border-color: rgba(255, 255, 255, .16);
+      color: var(--prit);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, .32), inset 0 1px 0 rgba(255, 255, 255, .22)
+    }
+
+    .btn.k {
+      background: linear-gradient(135deg, #ff8528, #ea580c);
+      border-color: rgba(255, 255, 255, .2);
+      color: var(--ink);
+      box-shadow: 0 8px 24px rgba(249, 115, 22, .32), inset 0 1px 0 rgba(255, 255, 255, .35)
+    }
+
+    .btn.wa {
+      background: linear-gradient(135deg, var(--wa), #15803d);
+      border-color: rgba(255, 255, 255, .18);
+      color: var(--wat);
+      box-shadow: 0 8px 24px rgba(22, 163, 74, .28), inset 0 1px 0 rgba(255, 255, 255, .22)
+    }
+
+    [data-theme=dark] .btn.wa {
+      background: linear-gradient(135deg, #22c55e, #16a34a)
+    }
+
+    .btn.big {
+      width: 100%;
+      min-height: 3.2rem;
+      font-size: 1.02rem;
+      border-radius: .95rem
+    }
+
+    .ib {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .3rem;
+      min-width: 2.35rem;
+      min-height: 2.35rem;
+      padding: 0 .62rem;
+      border: 1px solid var(--ln);
+      border-radius: .68rem;
+      background: var(--glass-hi);
+      font-size: .84rem;
+      font-weight: 700;
+      transition: border-color .16s ease, transform .16s ease, background-color .16s ease;
+    }
+
+    .ib:hover {
+      border-color: var(--ln-hi);
+      transform: translateY(-1px)
+    }
+
+    .ib.lang {
+      border-color: var(--ln-hi);
+      color: var(--ac);
+      background: var(--soft)
+    }
+
+    /* floating glass header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--ln);
+    }
+
+    header .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .45rem;
+      padding: .45rem 0;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      padding: 0;
+      line-height: 0;
+      max-width: 100%;
+    }
+
+    .logo img {
+      display: block;
+      height: clamp(2.15rem, 5.2vw, 2.7rem);
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    .nav {
+      display: none;
+      align-items: center;
+      gap: .15rem;
+      padding: .22rem;
+      border-radius: 999px;
+      background: var(--field);
+      border: 1px solid var(--ln);
+    }
+
+    .nav a {
+      padding: .36rem .82rem;
+      border-radius: 999px;
+      font-size: .86rem;
+      color: var(--mu);
+      transition: background-color .18s ease, color .18s ease;
+    }
+
+    .nav a:hover {
+      background: var(--glass-hi);
+      color: var(--tx)
+    }
+
+    @media(min-width:920px) {
+      .nav {
+        display: flex
+      }
+    }
+
+    .tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .3rem
+    }
+
+    /* futuristic hero */
+    .hero {
+      padding: 1.8rem 0 1.4rem;
+      position: relative
+    }
+
+    @media(min-width:900px) {
+      .hero {
+        padding: 3rem 0 2rem
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 1.4rem;
+      align-items: center
+    }
+
+    @media(min-width:900px) {
+      .hero-grid {
+        grid-template-columns: 1.22fr .82fr;
+        gap: 2.4rem
+      }
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .28rem .8rem;
+      border-radius: 999px;
+      background: var(--glass-hi);
+      border: 1px solid var(--ln);
+      box-shadow: var(--spec);
+      font-size: .8rem;
+      font-weight: 700;
+      color: var(--tx);
+      margin-bottom: .85rem;
+    }
+
+    .live-dot {
+      position: relative;
+      width: .52rem;
+      height: .52rem;
+      border-radius: 50%;
+      background: var(--wa);
+      flex: none
+    }
+
+    .live-dot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: var(--wa);
+      animation: pulse 2.2s infinite ease-out
+    }
+
+    .hero h1 {
+      font-size: clamp(1.95rem, 5.4vw, 3.3rem);
+      max-width: 14ch;
+      letter-spacing: -.035em;
+    }
+
+    .grad-tx {
+      background: linear-gradient(120deg, var(--ac) 0%, var(--hot) 95%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero .lead {
+      font-size: .98rem;
+      max-width: 32rem;
+      margin: .8rem 0 1.25rem;
+      color: var(--mu)
+    }
+
+    @media(min-width:960px) {
+      .hero .lead {
+        font-size: 1.05rem
+      }
+    }
+
+    .hero .acts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem
+    }
+
+    .hero .acts .btn {
+      flex: 1 1 10.5rem
+    }
+
+    @media(min-width:560px) {
+      .hero .acts .btn {
+        flex: 0 1 auto
+      }
+    }
+
+    .hero .tag {
+      margin: 1rem 0 0;
+      font-size: .88rem;
+      color: var(--mu)
+    }
+
+    .hero .tag b {
+      color: var(--tx)
+    }
+
+    /* hero showcase card */
+    .hero-card {
+      border-radius: 1.35rem;
+      padding: 1.15rem;
+      background: linear-gradient(155deg, var(--glass-hi), var(--glass));
+    }
+
+    .hero-logo {
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      display: grid;
+      place-items: center;
+      padding: .2rem 0 .85rem;
+      border-bottom: 1px solid var(--ln);
+      margin-bottom: .9rem;
+    }
+
+    .hero-logo img {
+      width: 100%;
+      max-width: 14.5rem;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      background: transparent
+    }
+
+    @media(min-width:960px) {
+      .hero-logo img {
+        max-width: 16.5rem
+      }
+    }
+
+    .steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: .65rem;
+      position: relative
+    }
+
+    .steps li {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      font-size: .89rem;
+      color: var(--mu)
+    }
+
+    .steps li span {
+      color: var(--tx);
+      font-weight: 500
+    }
+
+    .steps b {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 1.65rem;
+      height: 1.65rem;
+      border-radius: .55rem;
+      background: var(--soft);
+      border: 1px solid var(--ln-hi);
+      color: var(--ac);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: .84rem;
+    }
+
+    /* sleek metric / trust bar */
+    .trust-bar {
+      margin-top: 1.4rem;
+      border-radius: 1.1rem;
+      padding: .85rem 1.05rem;
+      display: grid;
+      gap: .65rem 1.2rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.5rem), 1fr));
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: .88rem;
+      font-weight: 600
+    }
+
+    .trust-ic {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: .55rem;
+      background: var(--soft);
+      color: var(--ac);
+    }
+
+    .trust-ic svg {
+      width: 1rem;
+      height: 1rem
+    }
+
+    /* quick rides command strip */
+    .quick-box {
+      margin-top: 1.1rem;
+      border-radius: 1.15rem;
+      padding: .95rem
+    }
+
+    .quick-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .25rem .8rem;
+      margin-bottom: .7rem
+    }
+
+    .quick-top h3 {
+      font-size: 1rem
+    }
+
+    .quick-top span {
+      font-size: .82rem;
+      color: var(--mu)
+    }
+
+    .qgrid {
+      display: grid;
+      gap: .6rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    }
+
+    .qcard {
+      background: var(--field);
+      border: 1px solid var(--ln);
+      border-radius: .9rem;
+      padding: .7rem .78rem;
+      display: flex;
+      flex-direction: column;
+      gap: .42rem;
+      transition: border-color .18s ease, transform .18s ease, background-color .18s ease;
+    }
+
+    .qcard:hover {
+      border-color: var(--ln-hi);
+      transform: translateY(-2px)
+    }
+
+    .qcard.on {
+      border-color: var(--ac);
+      background: var(--soft);
+      box-shadow: 0 0 0 1px var(--ac)
+    }
+
+    .qname {
+      font-weight: 700;
+      font-size: .9rem;
+      line-height: 1.25
+    }
+
+    .qfrom {
+      font-size: .82rem;
+      color: var(--ac);
+      font-weight: 700
+    }
+
+    .qacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem;
+      margin-top: auto
+    }
+
+    .qbtn {
+      flex: 1 1 auto;
+      min-height: 2.3rem;
+      padding: .24rem .58rem;
+      border: 1px solid var(--ln);
+      border-radius: .6rem;
+      background: var(--glass-hi);
+      font-size: .8rem;
+      font-weight: 700;
+      text-align: center;
+      transition: border-color .15s ease, background-color .15s ease, color .15s ease;
+    }
+
+    .qbtn:hover {
+      border-color: var(--ln-hi);
+      color: var(--ac)
+    }
+
+    .qbtn.on {
+      background: var(--pri);
+      border-color: var(--pri);
+      color: var(--prit)
+    }
+
+    /* live HUD fare estimator */
+    .est {
+      margin: 0 0 1.2rem;
+      padding: .85rem 1rem;
+      border-radius: .95rem;
+      background: linear-gradient(125deg, var(--soft), var(--hot-soft));
+      border: 1px solid var(--ln-hi);
+      display: flex;
+      flex-direction: column;
+      gap: .18rem;
+    }
+
+    .est-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem
+    }
+
+    .est-label {
+      font-size: .75rem;
+      font-weight: 700;
+      color: var(--ac);
+      text-transform: uppercase;
+      letter-spacing: .08em
+    }
+
+    .est-val {
+      font-family: "Space Grotesk", "Plus Jakarta Sans", "Noto Sans Oriya", sans-serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--tx);
+      font-variant-numeric: tabular-nums
+    }
+
+    .est-sub {
+      font-size: .82rem;
+      color: var(--mu)
+    }
+
+    /* booking layout + form */
+    .book-grid {
+      display: grid;
+      gap: 1.2rem;
+      margin-top: 1rem;
+      align-items: start
+    }
+
+    @media(min-width:960px) {
+      .book-grid {
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, .78fr);
+        gap: 1.5rem
+      }
+    }
+
+    form.glass {
+      border-radius: 1.25rem;
+      padding: clamp(1rem, 2.6vw, 1.5rem)
+    }
+
+    fieldset {
+      border: 0;
+      margin: 0 0 1.35rem;
+      padding: 0 0 1.25rem;
+      border-bottom: 1px solid var(--ln)
+    }
+
+    fieldset:last-of-type {
+      margin-bottom: 1.15rem;
+      padding-bottom: 0;
+      border-bottom: 0
+    }
+
+    legend {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      font-family: "Space Grotesk", "Plus Jakarta Sans", "Noto Sans Oriya", sans-serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      padding: 0;
+      margin-bottom: .55rem;
+    }
+
+    legend b {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: .55rem;
+      background: linear-gradient(135deg, var(--pri), var(--hot));
+      color: #fff;
+      font-size: .86rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: .88rem;
+      color: var(--mu);
+      margin: .65rem 0 .28rem
+    }
+
+    /* connected route pickup -> drop UI */
+    .route-box {
+      position: relative;
+      display: grid;
+      gap: .65rem;
+      padding: .8rem .85rem .8rem 2.15rem;
+      border-radius: .95rem;
+      background: var(--field);
+      border: 1px solid var(--ln);
+    }
+
+    .route-rail {
+      position: absolute;
+      left: .95rem;
+      top: 1.95rem;
+      bottom: 1.7rem;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--ac), var(--hot));
+      opacity: .65;
+    }
+
+    .route-rail::before,
+    .route-rail::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: .58rem;
+      height: .58rem;
+      border-radius: 50%;
+    }
+
+    .route-rail::before {
+      top: -.2rem;
+      background: var(--ac);
+      box-shadow: 0 0 0 3px var(--soft)
+    }
+
+    .route-rail::after {
+      bottom: -.2rem;
+      background: var(--hot);
+      box-shadow: 0 0 0 3px var(--hot-soft)
+    }
+
+    .route-box label {
+      margin: 0 0 .25rem
+    }
+
+    .route-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem
+    }
+
+    .swap-btn {
+      border: 1px solid var(--ln);
+      background: var(--glass-hi);
+      color: var(--ac);
+      border-radius: 999px;
+      padding: .18rem .68rem;
+      font-size: .78rem;
+      font-weight: 700;
+      min-height: 2rem;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+
+    .swap-btn:hover {
+      border-color: var(--ln-hi);
+      transform: translateY(-1px)
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      min-height: 2.85rem;
+      padding: .52rem .82rem;
+      border: 1px solid var(--ln);
+      border-radius: .72rem;
+      background: var(--field);
+      color: var(--tx);
+      font: inherit;
+      font-weight: 500;
+      transition: border-color .16s ease, box-shadow .16s ease, background-color .16s ease;
+    }
+
+    .route-box input {
+      background: var(--glass-hi)
+    }
+
+    @media(min-width:960px) {
+
+      input,
+      select,
+      textarea {
+        min-height: 2.95rem;
+        padding: .56rem .88rem
+      }
+    }
+
+    textarea {
+      min-height: 4.3rem;
+      resize: vertical
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--ac);
+      box-shadow: 0 0 0 3px var(--soft);
+      outline: none;
+    }
+
+    .row {
+      display: grid;
+      gap: 0 .85rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
+    }
+
+    .row>div {
+      min-width: 0
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .38rem;
+      margin-top: .55rem
+    }
+
+    .chip {
+      min-height: 2.35rem;
+      padding: .24rem .78rem;
+      border: 1px solid var(--ln);
+      border-radius: 999px;
+      background: var(--field);
+      font-size: .84rem;
+      transition: border-color .15s ease, background-color .15s ease, color .15s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--ln-hi);
+      color: var(--ac)
+    }
+
+    .chip.on {
+      border-color: var(--ac);
+      background: var(--soft);
+      color: var(--ac)
+    }
+
+    .opts {
+      display: grid;
+      gap: .48rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.2rem), 1fr));
+    }
+
+    .opt {
+      position: relative;
+      margin: 0;
+      font-weight: 400;
+      min-width: 0
+    }
+
+    .opt input {
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      opacity: 0;
+      min-height: 0;
+      width: 1px;
+      height: 1px
+    }
+
+    .opt span {
+      position: relative;
+      display: block;
+      min-height: 2.85rem;
+      padding: .54rem 2.1rem .54rem .82rem;
+      border: 1px solid var(--ln);
+      border-radius: .78rem;
+      background: var(--field);
+      cursor: pointer;
+      font-size: .9rem;
+      color: var(--tx);
+      transition: border-color .16s ease, background-color .16s ease, box-shadow .16s ease;
+    }
+
+    .opt span:hover {
+      border-color: var(--ln-hi)
+    }
+
+    .opt small {
+      display: block;
+      color: var(--mu);
+      font-size: .8rem
+    }
+
+    .opt input:checked+span {
+      border-color: var(--ac);
+      background: var(--soft);
+      box-shadow: 0 0 0 1px var(--ac);
+    }
+
+    .opt input:checked+span::after {
+      content: "✓";
+      position: absolute;
+      right: .75rem;
+      top: .56rem;
+      font-weight: 700;
+      color: var(--ac);
+    }
+
+    .opt input:focus-visible+span {
+      outline: 2.5px solid var(--ac);
+      outline-offset: 2px
+    }
+
+    .hint {
+      color: var(--mu);
+      margin: .7rem 0 0;
+      text-align: center;
+      font-size: .84rem
+    }
+
+    /* sticky glass summary panel */
+    .side {
+      border-radius: 1.2rem;
+      padding: 1.1rem
+    }
+
+    @media(min-width:960px) {
+      .side {
+        position: sticky;
+        top: 5.2rem
+      }
+    }
+
+    .side h3 {
+      font-size: 1.05rem;
+      margin-bottom: .65rem
+    }
+
+    .sum {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: .48rem
+    }
+
+    .sum li {
+      display: flex;
+      justify-content: space-between;
+      gap: .65rem;
+      padding-bottom: .46rem;
+      border-bottom: 1px solid var(--ln);
+      font-size: .88rem;
+    }
+
+    .sum li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0
+    }
+
+    .sum span {
+      color: var(--mu);
+      flex: none
+    }
+
+    .sum strong {
+      text-align: right;
+      word-break: break-word
+    }
+
+    .side-est {
+      margin-top: .8rem;
+      padding: .7rem .82rem;
+      border-radius: .8rem;
+      background: linear-gradient(125deg, var(--soft), var(--hot-soft));
+      border: 1px solid var(--ln-hi);
+      font-size: .84rem;
+    }
+
+    .side-est strong {
+      display: block;
+      color: var(--tx);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: .95rem;
+      margin-top: .12rem
+    }
+
+    .side-help {
+      margin-top: .9rem;
+      padding-top: .85rem;
+      border-top: 1px solid var(--ln);
+      display: grid;
+      gap: .55rem
+    }
+
+    .side-help p {
+      margin: 0;
+      font-size: .84rem
+    }
+
+    /* showroom fleet grid */
+    .cars {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.15rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    }
+
+    .car {
+      display: flex;
+      flex-direction: column;
+      gap: .4rem;
+      border-radius: 1.2rem;
+      padding: .9rem;
+      transition: transform .24s cubic-bezier(.22, 1, .36, 1), box-shadow .24s ease, border-color .24s ease;
+    }
+
+    .car:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--sh-lg);
+      border-color: var(--ln-hi)
+    }
+
+    .car.prem {
+      border-color: rgba(249, 115, 22, .48);
+      background: linear-gradient(160deg, var(--glass-hi), var(--hot-soft))
+    }
+
+    .car p {
+      margin: 0;
+      font-size: .89rem
+    }
+
+    .car .btn {
+      margin-top: auto;
+      width: 100%
+    }
+
+    .pic {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      aspect-ratio: 16/10;
+      margin-bottom: .35rem;
+      border-radius: .85rem;
+      background: radial-gradient(ellipse at 50% 85%, var(--glow-a), var(--field) 72%);
+      border: 1px solid var(--ln);
+      color: var(--ac);
+    }
+
+    .car.prem .pic {
+      background: radial-gradient(ellipse at 50% 85%, var(--glow-b), var(--field) 72%);
+      color: var(--hot)
+    }
+
+    .pic.loading::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(90deg, transparent, var(--shim), transparent);
+      animation: shimmer 1.3s infinite linear;
+      pointer-events: none;
+    }
+
+    .pic svg {
+      width: 100%;
+      max-width: 9.8rem;
+      padding: .5rem;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .18))
+    }
+
+    .slides {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      transition: transform .58s cubic-bezier(.4, 0, .2, 1);
+    }
+
+    .slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%
+    }
+
+    .slide:not(.ok) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      overflow: hidden;
+      pointer-events: none
+    }
+
+    .slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity .45s ease
+    }
+
+    .slide.ok img {
+      opacity: 1
+    }
+
+    .dots {
+      position: absolute;
+      left: 50%;
+      bottom: .48rem;
+      transform: translateX(-50%);
+      display: flex;
+      gap: .28rem;
+      padding: .24rem .45rem;
+      border-radius: 999px;
+      background: rgba(5, 8, 18, .58);
+      backdrop-filter: blur(6px);
+      z-index: 2;
+    }
+
+    .dots[hidden] {
+      display: none
+    }
+
+    .dot {
+      width: .38rem;
+      height: .38rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .45);
+      transition: width .25s ease, background-color .25s ease
+    }
+
+    .dot.on {
+      width: 1.15rem;
+      background: #fff
+    }
+
+    .car-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem;
+      margin: .05rem 0 .1rem
+    }
+
+    .badge {
+      display: inline-block;
+      padding: .18rem .58rem;
+      border-radius: 999px;
+      background: var(--soft);
+      border: 1px solid var(--ln);
+      color: var(--ac);
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .badge.prem {
+      background: linear-gradient(135deg, #ff8528, #ea580c);
+      border-color: transparent;
+      color: var(--ink)
+    }
+
+    .car h3 {
+      font-size: 1.12rem
+    }
+
+    .car-fare {
+      color: var(--ac);
+      font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+      font-weight: 700;
+      font-size: .88rem;
+      font-variant-numeric: tabular-nums
+    }
+
+    .car.prem .car-fare {
+      color: var(--hot)
+    }
+
+    /* fares grid */
+    .fares {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.15rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    }
+
+    .fare-card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 1.2rem;
+      padding: clamp(1rem, 2.5vw, 1.35rem);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+
+    .fare-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--sh-lg);
+      border-color: var(--ln-hi)
+    }
+
+    .fare-card.prem {
+      border-color: rgba(249, 115, 22, .48);
+      background: linear-gradient(160deg, var(--glass-hi), var(--hot-soft))
+    }
+
+    .fare-head {
+      padding-bottom: .7rem;
+      border-bottom: 1px solid var(--ln)
+    }
+
+    .fare-head h3 {
+      font-size: 1.14rem
+    }
+
+    .fare-head p {
+      margin: .2rem 0 0;
+      font-size: .84rem
+    }
+
+    .fare-list {
+      list-style: none;
+      margin: .25rem 0 0;
+      padding: 0
+    }
+
+    .fare-list li {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: .15rem .7rem;
+      padding: .55rem 0;
+      border-bottom: 1px solid var(--ln);
+      font-size: .9rem;
+    }
+
+    .fare-list li:last-child {
+      border-bottom: 0
+    }
+
+    .fare-route {
+      font-weight: 600
+    }
+
+    .fare-price {
+      color: var(--ac);
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: .96rem;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums
+    }
+
+    .fare-card.prem .fare-price {
+      color: var(--hot)
+    }
+
+    .fare-note {
+      flex: 1 0 100%;
+      color: var(--mu);
+      font-size: .8rem
+    }
+
+    .fare-local {
+      margin-top: auto;
+      padding: .72rem .88rem;
+      background: var(--field);
+      border: 1px solid var(--ln);
+      border-left: 3px solid var(--hot);
+      border-radius: .75rem;
+      font-size: .86rem;
+    }
+
+    .fare-local strong {
+      display: block;
+      margin-bottom: .15rem
+    }
+
+    .fare-card .btn {
+      margin-top: .85rem;
+      width: 100%
+    }
+
+    /* bento services */
+    .svc {
+      list-style: none;
+      margin: 1.1rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: .75rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr));
+    }
+
+    .svc li {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      padding: .85rem .95rem;
+      border-radius: .95rem;
+      font-weight: 600;
+      font-size: .91rem;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .svc li:hover {
+      transform: translateY(-2px);
+      border-color: var(--ln-hi)
+    }
+
+    .svc-ic {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 2rem;
+      height: 2rem;
+      border-radius: .62rem;
+      background: var(--soft);
+      color: var(--ac);
+    }
+
+    .svc-ic svg {
+      width: 1.05rem;
+      height: 1.05rem
+    }
+
+    /* faq */
+    .faqs {
+      display: grid;
+      gap: .65rem;
+      margin-top: 1.1rem
+    }
+
+    details.faq {
+      border-radius: .95rem;
+      padding: .78rem 1rem;
+      transition: border-color .18s ease
+    }
+
+    details.faq[open] {
+      border-color: var(--ln-hi)
+    }
+
+    details.faq summary {
+      font-weight: 700;
+      font-size: .94rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .7rem;
+      min-height: 2rem;
+    }
+
+    details.faq summary::-webkit-details-marker {
+      display: none
+    }
+
+    details.faq summary::after {
+      content: "+";
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 1.65rem;
+      height: 1.65rem;
+      border-radius: 50%;
+      background: var(--soft);
+      color: var(--ac);
+      font-size: 1.05rem;
+    }
+
+    details.faq[open] summary::after {
+      content: "−"
+    }
+
+    details.faq p {
+      margin: .55rem 0 0;
+      color: var(--mu);
+      font-size: .89rem
+    }
+
+    /* contact */
+    .contact-box {
+      border-radius: 1.3rem;
+      padding: clamp(1.15rem, 3vw, 1.8rem);
+      background: linear-gradient(135deg, var(--glass-hi), var(--soft));
+    }
+
+    .cta {
+      display: grid;
+      gap: .75rem;
+      margin-top: 1.1rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    }
+
+    /* footer + floating WhatsApp + toast */
+    footer {
+      border-top: 1px solid var(--ln);
+      padding: 1.9rem 0 2.2rem;
+      text-align: center;
+      color: var(--mu);
+      font-size: .86rem;
+    }
+
+    footer .wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .85rem
+    }
+
+    .float {
+      position: fixed;
+      right: .85rem;
+      bottom: .85rem;
+      z-index: 25;
+      max-width: calc(100% - 1.7rem);
+      min-height: 2.75rem;
+      border-radius: 999px;
+      padding: .5rem 1.08rem;
+      font-size: .9rem;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 4.4rem;
+      transform: translate(-50%, 12px);
+      background: var(--tx);
+      color: var(--bg);
+      padding: .52rem 1rem;
+      border-radius: 999px;
+      font-size: .85rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 30;
+      transition: opacity .25s ease, transform .25s ease;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .3);
+      max-width: calc(100% - 2rem);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0)
+    }
+
+    .ic {
+      width: 1.15em;
+      height: 1.15em;
+      flex: none
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HOW TO EDIT: change phone numbers, cars, fares, quick rides and places inside "EDIT HERE" below. -->
+  <header id="hdr">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="EASYRIDE home">
+        <img src="logo.png" alt="EasyRide Car Rental Service" width="520" height="234">
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#book" data-i="navBook">Book</a>
+        <a href="#cars" data-i="navCars">Fleet</a>
+        <a href="#fares" data-i="navFares">Fares</a>
+        <a href="#faq" data-i="navFaq">FAQ</a>
+        <a href="#contact" data-i="navContact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button class="ib lang" id="langBtn" type="button" aria-label="Switch language">ଓଡ଼ିଆ</button>
+        <button class="ib" id="fm" type="button" aria-label="Make text smaller">A−</button>
+        <button class="ib" id="fp" type="button" aria-label="Make text bigger">A+</button>
+        <button class="ib" id="theme" type="button" aria-label="Switch light or dark mode"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="live-pill"><span class="live-dot" aria-hidden="true"></span><span data-i="pill">Berhampur,
+                Odisha • 24×7 Dispatch</span></div>
+            <h1><span data-i="heroTitleA">Book your ride</span> <span class="grad-tx" data-i="heroTitleB">in one
+                minute</span></h1>
+            <p class="lead" data-i="heroLead">Pick a route, tap Send, and confirm straight on WhatsApp. Transparent
+              starting fares, clean vehicles, zero sign-up.</p>
+            <div class="acts">
+              <a class="btn k" href="#book" data-i="btnBook">Book a car</a>
+              <a class="btn" id="call1" href="#">Call us</a>
+            </div>
+            <p class="tag"><b data-i="tagline">Your Journey, Our Responsibility.</b> <span data-i="tagSub">Trusted
+                drivers across Odisha &amp; Visakhapatnam.</span></p>
+          </div>
+
+          <div class="hero-card glass spot">
+            <div class="hero-logo">
+              <img src="logo.png" alt="EasyRide Car Rental Service" width="520" height="234">
+            </div>
+            <ol class="steps">
+              <li><b>01</b><span data-i="step1">Pick a quick route or enter pickup &amp; drop</span></li>
+              <li><b>02</b><span data-i="step2">Send your pre-filled trip on WhatsApp</span></li>
+              <li><b>03</b><span data-i="step3">Get instant confirmation &amp; clear fare</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="trust-bar glass reveal">
+          <div class="trust-item"><span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M5 13l4 4L19 7" />
+              </svg></span><span data-i="tr1">Clean, AC vehicles</span></div>
+          <div class="trust-item"><span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg></span><span data-i="tr2">Verified drivers</span></div>
+          <div class="trust-item"><span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg></span><span data-i="tr3">On-time 24×7 pickup</span></div>
+          <div class="trust-item"><span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg></span><span data-i="tr4">Clear upfront fares</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book">
+      <div class="wrap">
+        <span class="kicker" data-i="kBook">Instant Booking</span>
+        <h2 data-i="bookTitle">Book your ride</h2>
+        <p class="mu" data-i="bookSub">Tap a quick route below or fill four short steps. WhatsApp opens with everything
+          ready—just press Send.</p>
+
+        <!-- Quick Ride Command Strip -->
+        <div class="quick-box glass reveal">
+          <div class="quick-top">
+            <h3 data-i="quickTitle">Quick ride options</h3>
+            <span data-i="quickSub">Tap to auto-fill route &amp; adjust starting fare</span>
+          </div>
+          <div class="qgrid" id="quickGrid"></div>
+        </div>
+
+        <div class="book-grid">
+          <form id="f" class="glass reveal">
+            <div class="est" id="estBox" aria-live="polite">
+              <div class="est-top"><span class="est-label" data-i="estLabel">Starting from fare</span></div>
+              <span class="est-val" id="estVal">Starting from ₹2,000 (4-Seater) • ₹2,600 (7-Seater) • ₹7,000 (Thar
+                Roxx)</span>
+              <span class="est-sub" id="estSub">Choose a route, trip type and car to see exact starting fares.</span>
+            </div>
+
+            <fieldset>
+              <legend><b>1</b><span data-i="s1">Route</span></legend>
+              <div class="route-box">
+                <div class="route-rail" aria-hidden="true"></div>
+                <div>
+                  <div class="route-head">
+                    <label for="pickup" data-i="lblPickup">Pickup place</label>
+                    <button type="button" class="swap-btn" id="swapBtn" data-i="btnSwap">⇅ Swap</button>
+                  </div>
+                  <input id="pickup" name="pickup" required autocomplete="street-address"
+                    placeholder="Example: Gandhinagar, Berhampur">
+                </div>
+                <div>
+                  <label for="dest" data-i="lblDest">Going to</label>
+                  <input id="dest" name="dest" required placeholder="Type a place, or tap one below">
+                </div>
+              </div>
+              <div class="chips" id="chips" role="group" aria-label="Popular places"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend><b>2</b><span data-i="s2">Schedule</span></legend>
+              <div class="row">
+                <div>
+                  <label for="date" data-i="lblDate">Date</label>
+                  <input id="date" name="date" type="date" required>
+                  <div class="chips">
+                    <button type="button" class="chip" data-day="0" data-i="today">Today</button>
+                    <button type="button" class="chip" data-day="1" data-i="tomorrow">Tomorrow</button>
+                  </div>
+                </div>
+                <div>
+                  <label for="time" data-i="lblTime">Pickup time</label>
+                  <input id="time" name="time" type="time" required>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><b>3</b><span data-i="s3">Vehicle &amp; trip</span></legend>
+              <div class="opts" id="carPick"></div>
+              <div class="row">
+                <div>
+                  <label for="pax" data-i="lblPax">How many people?</label>
+                  <select id="pax" name="pax" required></select>
+                  <p class="mu" id="paxNote" aria-live="polite" style="margin:.35rem 0 0;font-size:.84rem"></p>
+                </div>
+                <div>
+                  <label data-i="lblTrip">Trip type</label>
+                  <div class="opts">
+                    <label class="opt"><input type="radio" name="trip" value="One way" required><span
+                        data-i="oneWay">One way</span></label>
+                    <label class="opt"><input type="radio" name="trip" value="Round trip"><span data-i="roundTrip">Round
+                        trip</span></label>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><b>4</b><span data-i="s4">Your details</span></legend>
+              <div class="row">
+                <div>
+                  <label for="name" data-i="lblName">Your name</label>
+                  <input id="name" name="name" required autocomplete="name" placeholder="Your full name">
+                </div>
+                <div>
+                  <label for="mobile" data-i="lblMobile">Mobile number</label>
+                  <input id="mobile" name="mobile" type="tel" inputmode="tel" required autocomplete="tel"
+                    pattern="[0-9 +\-()]{10,18}" title="Enter your 10 digit mobile number"
+                    placeholder="10 digit number">
+                </div>
+              </div>
+              <label for="note" data-i="lblNote">Anything else? (optional)</label>
+              <textarea id="note" name="note" placeholder="Example: 3 big bags, need a child seat"></textarea>
+            </fieldset>
+
+            <button class="btn wa big" type="submit">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path
+                  d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.08A9.93 9.93 0 1 0 12.04 2Zm5.8 14.08c-.24.68-1.4 1.3-1.95 1.38-.52.08-1.18.11-1.9-.12a17.5 17.5 0 0 1-1.72-.63c-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.59c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.51.23.58.35.08.13.08.73-.16 1.41Z" />
+              </svg>
+              <span data-i="btnSend">Send booking on WhatsApp</span>
+            </button>
+            <p class="hint" data-i="hint">Confirmed once we reply on WhatsApp. Your name &amp; number are saved on this
+              phone for faster next bookings.</p>
+          </form>
+
+          <aside class="side glass spot reveal" aria-label="Booking summary and help">
+            <h3 data-i="sumTitle">Live trip summary</h3>
+            <ul class="sum">
+              <li><span data-i="sumPickup">Pickup</span><strong id="sPickup">Not entered yet</strong></li>
+              <li><span data-i="sumDest">Going to</span><strong id="sDest">Not entered yet</strong></li>
+              <li><span data-i="sumWhen">When</span><strong id="sWhen">Pick date &amp; time</strong></li>
+              <li><span data-i="sumCar">Car</span><strong id="sCar">Any car</strong></li>
+              <li><span data-i="sumPax">People &amp; trip</span><strong id="sPax">Not selected yet</strong></li>
+            </ul>
+            <div class="side-est">
+              <span class="mu" data-i="estLabel">Starting from fare</span>
+              <strong id="sideEst">Starting from ₹2,000</strong>
+            </div>
+            <div class="side-help">
+              <p class="mu" data-i="callHelp">Prefer to book by phone? Call our 24×7 desk directly.</p>
+              <a class="btn p" id="call3" href="#">Call us</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="cars">
+      <div class="wrap">
+        <span class="kicker" data-i="kCars">Showroom</span>
+        <h2 data-i="carsTitle">Our fleet</h2>
+        <p class="mu" data-i="carsSub">Not sure which vehicle? Choose "Any car" in the form and we will suggest the best
+          fit.</p>
+        <div class="cars" id="carList"></div>
+      </div>
+    </section>
+
+    <section id="fares">
+      <div class="wrap">
+        <span class="kicker" data-i="kFares">Transparent Pricing</span>
+        <h2 data-i="faresTitle">Starting fares</h2>
+        <p class="mu" data-i="faresSub">All prices below are starting from fares. Exact fare is confirmed on WhatsApp
+          before your ride.</p>
+        <div class="fares" id="fareList"></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <span class="kicker" data-i="kSvc">Capabilities</span>
+        <h2 data-i="svcTitle">What we do</h2>
+        <ul class="svc reveal" id="svcList"></ul>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <span class="kicker" data-i="kFaq">Good to Know</span>
+        <h2 data-i="faqTitle">Common questions</h2>
+        <p class="mu" data-i="faqSub">Quick answers before you book.</p>
+        <div class="faqs reveal" id="faqList"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-box glass spot reveal">
+          <span class="kicker" data-i="kContact">24×7 Desk</span>
+          <h2 data-i="contactTitle">Talk to us</h2>
+          <p class="mu" id="addr" style="margin:.35rem 0 .15rem"></p>
+          <p class="mu" style="margin:0" data-i="support24">Booking support is available 24×7.</p>
+          <div class="cta">
+            <a class="btn p" id="call2" href="#">Call us</a>
+            <a class="btn wa" id="wa2" href="#" target="_blank" rel="noopener" data-i="chatWa">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="Back to top">
+        <img src="logo.png" alt="EasyRide Car Rental Service" width="520" height="234">
+      </a>
+      <a class="btn" id="share" href="#" target="_blank" rel="noopener" data-i="shareBtn">Share this page on
+        WhatsApp</a>
+      <div>© <span id="yr"></span> EASYRIDE Car Rental Service, Berhampur, Odisha</div>
+    </div>
+  </footer>
+
+  <a class="btn wa float" id="wa3" href="#" target="_blank" rel="noopener">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+      <path
+        d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.1 4 4.1-1.08A9.93 9.93 0 1 0 12.04 2Zm5.8 14.08c-.24.68-1.4 1.3-1.95 1.38-.52.08-1.18.11-1.9-.12a17.5 17.5 0 0 1-1.72-.63c-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.59c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.51.23.58.35.08.13.08.73-.16 1.41Z" />
+    </svg>
+    <span data-i="chatWa">Chat on WhatsApp</span>
+  </a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ===== EDIT HERE ===== */
+    const C = {
+      callPhone: '919348145150',
+      callShow: '+91 93481 45150',
+      waPhone: '919114495912',
+      addr: 'Berhampur, Odisha, India',
+      addrOr: 'ବ୍ରହ୍ମପୁର, ଓଡ଼ିଶା, ଭାରତ'
+    };
+    // Single source of truth for prices (updates English, Odia & live estimator together)
+    const RATES = {
+      s4: { bbsr: 2000, puri: 2700, visp: 3800, vispRev: 3700, km: 10, localDay: 900, localKmL: 10 },
+      s7: { bbsr: 2600, puri: 3200, visp: 5000, vispRev: 4800, km: 14, localDay: 1300, localKmL: 8 },
+      prem: { bbsr: 7000, km: 35 } // Mahindra Thar Roxx (Premium SUV)
+    };
+    // tier: 's4' (4-seater sedan), 's7' (7-seater), 'prem' (Thar Roxx premium), 'van' (17-seater)
+    // imgs: 2 photos per car inside "cars/" folder (auto-slides & lazy-loads when visible).
+    const CARS = [
+      { n: 'Maruti Suzuki Dzire', t: 'Sedan', tOr: 'ସେଡାନ୍ (୪-ସିଟର୍)', max: 4, tier: 's4', k: 'sedan', imgs: ['cars/Dzire1.png', 'cars/Dzire2.png'], d: 'Comfortable sedan for city and outstation rides.', dOr: 'ସହର ଓ ବାହାର ଯାତ୍ରା ପାଇଁ ଆରାମଦାୟକ ୪-ସିଟର୍ ଗାଡ଼ି।' },
+      { n: 'Mahindra Thar Roxx', t: 'Premium SUV', tOr: 'ପ୍ରିମିୟମ୍ SUV', max: 4, tier: 'prem', k: 'suv', imgs: ['cars/Thar1.png', 'cars/Thar2.png'], d: 'Flagship luxury SUV for weddings, special tours & highway drives.', dOr: 'ସ୍ପେଶାଲ୍ ଟ୍ରିପ୍, ବିବାହ ଓ ଲମ୍ବା ଯାତ୍ରା ପାଇଁ ପ୍ରିମିୟମ୍ SUV।' },
+      { n: 'Maruti Suzuki Ertiga', t: '7-seater', tOr: '୭-ସିଟର୍', max: 7, tier: 's7', k: 'suv', imgs: ['cars/Ertiga1.png', 'cars/Ertiga2.png'], d: 'Spacious cabin built for family and group travel.', dOr: 'ପରିବାର ଓ ଗ୍ରୁପ୍ ଯାତ୍ରା ପାଇଁ ବଡ଼ ଓ ଆରାମଦାୟକ ଗାଡ଼ି।' },
+      { n: 'Toyota Innova Crysta', t: 'Premium 7-seater', tOr: 'ପ୍ରିମିୟମ୍ ୭-ସିଟର୍', max: 7, tier: 's7', k: 'suv', imgs: ['cars/Innova1.png', 'cars/Innova2.png'], d: 'Plush 7-seater for effortless long-distance journeys.', dOr: 'ଲମ୍ବା ଓ ଆରାମଦାୟକ ଯାତ୍ରା ପାଇଁ ପ୍ରିମିୟମ୍ ୭-ସିଟର୍।' },
+      { n: 'Force Traveller', t: '17-seater van', tOr: '୧୭-ସିଟର୍ ଭ୍ୟାନ୍', max: 17, tier: 'van', k: 'van', imgs: ['cars/Traveller1.png', 'cars/Traveller2.png'], d: 'High-capacity AC van for large families, groups & tours.', dOr: 'ବଡ଼ ପରିବାର ଓ ଟୁର୍ ପାଇଁ ୧୭-ସିଟର୍ ଭ୍ୟାନ୍।' },
+      { n: 'Force Urbania', t: '17-seater van', tOr: '୧୭-ସିଟର୍ ଭ୍ୟାନ୍', max: 17, tier: 'van', k: 'van', imgs: ['cars/Urbania1.png', 'cars/Urbania2.png'], d: 'Next-gen executive van for comfortable group travel.', dOr: 'ଆଧୁନିକ ଓ ଆରାମଦାୟକ ୧୭-ସିଟର୍ ଗ୍ରୁପ୍ ଭ୍ୟାନ୍।' }
+    ];
+    const PLACES = ['Bhubaneswar Airport', 'Puri', 'Visakhapatnam', 'Gopalpur Beach', 'Taratarini Temple', 'Berhampur sightseeing'];
+    const QUICK_RIDES = [
+      { id: 'bbsr', en: 'Berhampur ↔ Bhubaneswar', or: 'ବ୍ରହ୍ମପୁର ↔ ଭୁବନେଶ୍ୱର', pickup: 'Berhampur', dest: 'Bhubaneswar', modes: ['One way', 'Round trip'] },
+      { id: 'puri', en: 'Berhampur ↔ Puri', or: 'ବ୍ରହ୍ମପୁର ↔ ପୁରୀ', pickup: 'Berhampur', dest: 'Puri', modes: ['One way', 'Round trip'] },
+      { id: 'visp', en: 'Berhampur ↔ Visakhapatnam', or: 'ବ୍ରହ୍ମପୁର ↔ ବିଶାଖାପାଟଣା', pickup: 'Berhampur', dest: 'Visakhapatnam', modes: ['One way', 'Round trip'] },
+      { id: 'local', en: 'Local Tour (under 280 km)', or: 'ଲୋକାଲ୍ ଟୁର୍ (୨୮୦ କି.ମି. ଭିତରେ)', pickup: 'Berhampur', dest: 'Berhampur Local Sightseeing', modes: ['Round trip'] }
+    ];
+    /* ===================== */
+
+    const $ = s => document.querySelector(s), R = document.documentElement;
+    const g = k => { try { return localStorage.getItem(k) } catch (e) { } }, s = (k, v) => { try { localStorage.setItem(k, v) } catch (e) { } };
+    const inr = n => '₹' + Number(n).toLocaleString('en-IN');
+
+    const TXT = {
+      en: {
+        langBtn: 'ଓଡ଼ିଆ', navBook: 'Book', navCars: 'Fleet', navFares: 'Fares', navFaq: 'FAQ', navContact: 'Contact',
+        pill: 'Berhampur, Odisha • 24×7 Dispatch',
+        heroTitleA: 'Book your ride', heroTitleB: 'in one minute',
+        heroLead: 'Pick a route, tap Send, and confirm straight on WhatsApp. Transparent starting fares, clean vehicles, zero sign-up.',
+        btnBook: 'Book a car', tagline: 'Your Journey, Our Responsibility.', tagSub: 'Trusted drivers across Odisha & Visakhapatnam.',
+        step1: 'Pick a quick route or enter pickup & drop', step2: 'Send your pre-filled trip on WhatsApp', step3: 'Get instant confirmation & clear fare',
+        tr1: 'Clean, AC vehicles', tr2: 'Verified drivers', tr3: 'On-time 24×7 pickup', tr4: 'Clear upfront fares',
+        kBook: 'Instant Booking', bookTitle: 'Book your ride', bookSub: 'Tap a quick route below or fill four short steps. WhatsApp opens with everything ready—just press Send.',
+        quickTitle: 'Quick ride options', quickSub: 'Tap to auto-fill route & adjust starting fare',
+        estLabel: 'Starting from fare',
+        s1: 'Route', lblPickup: 'Pickup place', phPickup: 'Example: Gandhinagar, Berhampur',
+        lblDest: 'Going to', phDest: 'Type a place, or tap one below', btnSwap: '⇅ Swap',
+        s2: 'Schedule', lblDate: 'Date', today: 'Today', tomorrow: 'Tomorrow', lblTime: 'Pickup time',
+        s3: 'Vehicle & trip', anyCar: 'Any car', anyCarSub: 'We will suggest the best fit',
+        lblPax: 'How many people?', selPax: 'Select number of people',
+        lblTrip: 'Trip type', oneWay: 'One way', roundTrip: 'Round trip',
+        s4: 'Your details', lblName: 'Your name', phName: 'Your full name', lblMobile: 'Mobile number', phMobile: '10 digit number',
+        lblNote: 'Anything else? (optional)', phNote: 'Example: 3 big bags, need a child seat',
+        btnSend: 'Send booking on WhatsApp', hint: 'Confirmed once we reply on WhatsApp. Your name & number are saved on this phone for faster next bookings.',
+        sumTitle: 'Live trip summary', sumPickup: 'Pickup', sumDest: 'Going to', sumWhen: 'When', sumCar: 'Car', sumPax: 'People & trip',
+        notEntered: 'Not entered yet', pickWhen: 'Pick date & time', notSel: 'Not selected yet',
+        callHelp: 'Prefer to book by phone? Call our 24×7 desk directly.', callPrefix: 'Call ',
+        kCars: 'Showroom', carsTitle: 'Our fleet', carsSub: 'Not sure which vehicle? Choose "Any car" in the form and we will suggest the best fit.',
+        upTo: n => `Up to ${n} people`, bookThis: 'Book this car', bookGroup: t => `Book ${t}`,
+        kFares: 'Transparent Pricing', faresTitle: 'Starting fares', faresSub: 'All prices below are starting from fares. Exact fare is confirmed on WhatsApp before your ride.',
+        kSvc: 'Capabilities', svcTitle: 'What we do',
+        svcs: ['Airport pickup & drop', 'Outstation trips', 'Local city travel', 'One way & round trips', 'Family trips', 'Temple & sightseeing tours', 'Corporate travel'],
+        kFaq: 'Good to Know', faqTitle: 'Common questions', faqSub: 'Quick answers before you book.',
+        faqs: [
+          ['Are toll and driver fooding included in round trips?', 'For round trips, per-km rates apply and highway tolls, parking and driver fooding are extra. We always share the clear breakdown on WhatsApp before confirming.'],
+          ['Do I have to pay online in advance?', 'No online payment is required on this website. Just send your trip on WhatsApp, confirm the fare with us, and pay easily as agreed.'],
+          ['Why is Mahindra Thar Roxx priced differently?', 'Thar Roxx is a flagship premium SUV priced at starting from ₹35/km (around ₹7,000 for Bhubaneswar trips), separate from regular 4-seater sedan fares.'],
+          ['Can I book an early morning or late-night airport pickup?', 'Yes, booking support and pickups run 24×7. Book a few hours ahead so we assign your driver on time.']
+        ],
+        kContact: '24×7 Desk', contactTitle: 'Talk to us', support24: 'Booking support is available 24×7.', chatWa: 'Chat on WhatsApp',
+        shareBtn: 'Share this page on WhatsApp',
+        startingFrom: 'Starting from', tollExtra: 'toll & fooding extra',
+        localNote: (d, k) => `Starting from ${inr(d)} day rent + fuel (1L / ${k} km)`,
+        toastRoute: (r, m) => `Filled: ${r} (${m})`, toastCar: n => `Selected ${n}`, toastSwap: 'Swapped pickup & destination',
+        paxFits: (n, m) => `${n} seats up to ${m} people.`, paxAny: 'We will suggest a car that fits your group.',
+        vanQuote: 'Starting fare on WhatsApp — we reply with the best group rate.',
+        defaultEstSub: 'Pick a quick route, trip type & car to see exact starting fares.',
+        confirmNote: 'Exact fare confirmed on WhatsApp before your trip.'
+      },
+      or: {
+        langBtn: 'English', navBook: 'ବୁକ୍', navCars: 'ଗାଡ଼ି', navFares: 'ଭଡ଼ା', navFaq: 'ପ୍ରଶ୍ନୋତ୍ତର', navContact: 'ଯୋଗାଯୋଗ',
+        pill: 'ବ୍ରହ୍ମପୁର, ଓଡ଼ିଶା • ୨୪×୭ ସେବା',
+        heroTitleA: 'ମାତ୍ର ୧ ମିନିଟ୍‌ରେ', heroTitleB: 'ଗାଡ଼ି ବୁକ୍ କରନ୍ତୁ',
+        heroLead: 'ରୁଟ୍ ବାଛନ୍ତୁ, WhatsApp ରେ ପଠାନ୍ତୁ ଓ ତୁରନ୍ତ କନଫର୍ମ କରନ୍ତୁ। ସ୍ପଷ୍ଟ ଆରମ୍ଭ ଭଡ଼ା, ସଫା ଗାଡ଼ି, କୌଣସି ସାଇନ୍-ଅପ୍ ନାହିଁ।',
+        btnBook: 'ଗାଡ଼ି ବୁକ୍ କରନ୍ତୁ', tagline: 'ଆପଣଙ୍କ ଯାତ୍ରା, ଆମର ଦାୟିତ୍ୱ।', tagSub: 'ଓଡ଼ିଶା ଓ ବିଶାଖାପାଟଣା ପାଇଁ ବିଶ୍ୱସ୍ତ ସେବା।',
+        step1: 'ରୁଟ୍ ବାଛନ୍ତୁ କିମ୍ବା ପିକଅପ୍ ଓ ଗନ୍ତବ୍ୟ ଲେଖନ୍ତୁ', step2: 'WhatsApp ରେ ବୁକିଂ ମେସେଜ୍ ପଠାନ୍ତୁ', step3: 'ତୁରନ୍ତ କନଫର୍ମେସନ୍ ଓ ସ୍ପଷ୍ଟ ଭଡ଼ା ପାଆନ୍ତୁ',
+        tr1: 'ସଫା ଓ AC ଗାଡ଼ି', tr2: 'ଅନୁଭବୀ ଡ୍ରାଇଭର୍', tr3: '୨୪×୭ ସଠିକ୍ ପିକଅପ୍', tr4: 'ଯାତ୍ରା ପୂର୍ବରୁ ସ୍ପଷ୍ଟ ଭଡ଼ା',
+        kBook: 'ତୁରନ୍ତ ବୁକିଂ', bookTitle: 'ଆପଣଙ୍କ ଯାତ୍ରା ବୁକ୍ କରନ୍ତୁ', bookSub: 'ତଳେ ଥିବା ରୁଟ୍ ବାଛନ୍ତୁ କିମ୍ବା ୪ଟି ଛୋଟ ସୋପାନ ପୂରଣ କରନ୍ତୁ। WhatsApp ରେ ମେସେଜ୍ ପ୍ରସ୍ତୁତ ହୋଇ ଖୋଲିବ—ଖାଲି Send ଦବାନ୍ତୁ।',
+        quickTitle: 'ଜଲଦି ବୁକିଂ ରୁଟ୍', quickSub: 'ରୁଟ୍ ବାଛିଲେ ଫର୍ମ ପୂରଣ ହେବ ଓ ଆରମ୍ଭ ଭଡ଼ା ଦେଖାଯିବ',
+        estLabel: 'ଆନୁମାନିକ ଆରମ୍ଭ ଭଡ଼ା',
+        s1: 'ରୁଟ୍', lblPickup: 'ପିକଅପ୍ ସ୍ଥାନ', phPickup: 'ଉଦାହରଣ: ଗାନ୍ଧୀନଗର, ବ୍ରହ୍ମପୁର',
+        lblDest: 'କେଉଁଠିକୁ ଯିବେ', phDest: 'ସ୍ଥାନ ଲେଖନ୍ତୁ କିମ୍ବା ତଳୁ ବାଛନ୍ତୁ', btnSwap: '⇅ ଅଦଳବଦଳ',
+        s2: 'ସମୟସୂଚୀ', lblDate: 'ତାରିଖ', today: 'ଆଜି', tomorrow: 'ଆସନ୍ତାକାଲି', lblTime: 'ପିକଅପ୍ ସମୟ',
+        s3: 'ଗାଡ଼ି ଓ ଯାତ୍ରା', anyCar: 'ଯେକୌଣସି ଗାଡ଼ି', anyCarSub: 'ଆମେ ସବୁଠୁ ଭଲ ଗାଡ଼ି ଜଣାଇବୁ',
+        lblPax: 'କେତେ ଜଣ ଯିବେ?', selPax: 'ଲୋକ ସଂଖ୍ୟା ବାଛନ୍ତୁ',
+        lblTrip: 'ଯାତ୍ରା ପ୍ରକାର', oneWay: 'One way (ଏକତରଫା)', roundTrip: 'Round trip (ଯିବା-ଆସିବା)',
+        s4: 'ଆପଣଙ୍କ ବିବରଣୀ', lblName: 'ଆପଣଙ୍କ ନାମ', phName: 'ଆପଣଙ୍କ ପୂରା ନାମ', lblMobile: 'ମୋବାଇଲ୍ ନମ୍ବର', phMobile: '୧୦ ଅଙ୍କ ବିଶିଷ୍ଟ ନମ୍ବର',
+        lblNote: 'ଆଉ କିଛି ସୂଚନା? (ଇଚ୍ଛାଧୀନ)', phNote: 'ଉଦାହରଣ: ୩ଟି ବଡ଼ ବ୍ୟାଗ୍ ଅଛି',
+        btnSend: 'WhatsApp ରେ ବୁକିଂ ପଠାନ୍ତୁ', hint: 'ଆମେ ଉତ୍ତର ଦେବା ପରେ ବୁକିଂ କନଫର୍ମ ହେବ। ପରବର୍ତ୍ତୀ ସମୟ ପାଇଁ ଆପଣଙ୍କ ନାମ ଓ ନମ୍ବର ଏହି ଫୋନ୍‌ରେ ସେଭ୍ ରହିବ।',
+        sumTitle: 'ଆପଣଙ୍କ ଯାତ୍ରା ସାରାଂଶ', sumPickup: 'ପିକଅପ୍', sumDest: 'ଗନ୍ତବ୍ୟ', sumWhen: 'ସମୟ', sumCar: 'ଗାଡ଼ି', sumPax: 'ଲୋକ ଓ ଟ୍ରିପ୍',
+        notEntered: 'ଲେଖା ହୋଇନାହିଁ', pickWhen: 'ତାରିଖ ଓ ସମୟ ବାଛନ୍ତୁ', notSel: 'ବଛା ହୋଇନାହିଁ',
+        callHelp: 'ଫୋନ୍‌ରେ ବୁକ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି? ଯେକୌଣସି ସମୟରେ କଲ୍ କରନ୍ତୁ।', callPrefix: 'କଲ୍: ',
+        kCars: 'ଶୋରୁମ୍', carsTitle: 'ଆମର ଗାଡ଼ିସମୂହ', carsSub: 'କେଉଁ ଗାଡ଼ି ନେବେ ଭାବୁଛନ୍ତି? ଫର୍ମରେ "ଯେକୌଣସି ଗାଡ଼ି" ବାଛନ୍ତୁ, ଆମେ ସଠିକ୍ ପରାମର୍ଶ ଦେବୁ।',
+        upTo: n => `${n} ଜଣ ପର୍ଯ୍ୟନ୍ତ`, bookThis: 'ଏହି ଗାଡ଼ି ବୁକ୍ କରନ୍ତୁ', bookGroup: t => `${t} ବୁକ୍ କରନ୍ତୁ`,
+        kFares: 'ସ୍ପଷ୍ଟ ଭଡ଼ା', faresTitle: 'ଆରମ୍ଭ ଭଡ଼ା ତାଲିକା', faresSub: 'ତଳେ ଥିବା ସମସ୍ତ ଭଡ଼ା "Starting from" (ଆରମ୍ଭ ମୂଲ୍ୟ)। ଯାତ୍ରା ପୂର୍ବରୁ WhatsApp ରେ ସଠିକ୍ ଭଡ଼ା କନଫର୍ମ କରାଯିବ।',
+        kSvc: 'ସେବାସମୂହ', svcTitle: 'ଆମର ସେବା',
+        svcs: ['ଏୟାରପୋର୍ଟ ପିକଅପ୍ ଓ ଡ୍ରପ୍', 'ଆଉଟଷ୍ଟେସନ୍ ଯାତ୍ରା', 'ସହର ଭିତରେ ଯାତ୍ରା', 'One way ଓ Round trip', 'ପରିବାର ଯାତ୍ରା', 'ମନ୍ଦିର ଓ ପର୍ଯ୍ୟଟନ ଭ୍ରମଣ', 'କର୍ପୋରେଟ୍ ଯାତ୍ରା'],
+        kFaq: 'ଜରୁରୀ ତଥ୍ୟ', faqTitle: 'ସାଧାରଣ ପ୍ରଶ୍ନୋତ୍ତର', faqSub: 'ବୁକିଂ ପୂର୍ବରୁ କିଛି ଜରୁରୀ ତଥ୍ୟ।',
+        faqs: [
+          ['Round trip ରେ ଟୋଲ୍ ଓ ଡ୍ରାଇଭର୍ ଖାଇବା ଖର୍ଚ୍ଚ ଅଲଗା କି?', 'ହଁ, Round trip ରେ କି.ମି. ହିସାବରେ ଭଡ଼ା ଲାଗେ ଏବଂ ଟୋଲ୍, ପାର୍କିଂ ଓ ଡ୍ରାଇଭର୍ ଫୁଡିଂ ଅଲଗା ରହେ। ବୁକିଂ କନଫର୍ମ ପୂର୍ବରୁ ଆମେ WhatsApp ରେ ସ୍ପଷ୍ଟ ଭାବେ ଜଣାଇଦେବୁ।'],
+          ['ଆଗରୁ ଅନ୍‌ଲାଇନ୍ ପେମେଣ୍ଟ କରିବାକୁ ପଡ଼ିବ କି?', 'ନା, ଏହି ୱେବସାଇଟ୍‌ରେ କୌଣସି ଅନ୍‌ଲାଇନ୍ ପେମେଣ୍ଟ ଦରକାର ନାହିଁ। WhatsApp ରେ ବୁକିଂ ପଠାନ୍ତୁ ଓ ଭଡ଼ା କନଫର୍ମ କରନ୍ତୁ।'],
+          ['Mahindra Thar Roxx ର ଭଡ଼ା କାହିଁକି ଅଲଗା?', 'Thar Roxx ଏକ ପ୍ରିମିୟମ୍ SUV, ଯାହାର ଆରମ୍ଭ ଭଡ଼ା କି.ମି. ପିଛା ₹୩୫ (ଭୁବନେଶ୍ୱର ଟ୍ରିପ୍ ପାଇଁ ଆରମ୍ଭ ₹୭,୦୦୦)। ଏହା ସାଧାରଣ ୪-ସିଟର୍ ଭଡ଼ାଠାରୁ ଅଲଗା।'],
+          ['ଭୋର୍ କିମ୍ବା ବିଳମ୍ବିତ ରାତିରେ ଏୟାରପୋର୍ଟ ପିକଅପ୍ ମିଳିବ କି?', 'ହଁ, ଆମର ସେବା ୨୪×୭ ଉପଲବ୍ଧ। କିଛି ଘଣ୍ଟା ଆଗରୁ ବୁକ୍ କରିଦେଲେ ଡ୍ରାଇଭର୍ ସଠିକ୍ ସମୟରେ ପହଞ୍ଚିବେ।']
+        ],
+        kContact: '୨୪×୭ ସହାୟତା', contactTitle: 'ଆମ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ', support24: 'ବୁକିଂ ସହାୟତା ୨୪×୭ ଉପଲବ୍ଧ।', chatWa: 'WhatsApp ରେ କଥା ହୁଅନ୍ତୁ',
+        shareBtn: 'ଏହି ପେଜ୍ WhatsApp ରେ ସେୟାର୍ କରନ୍ତୁ',
+        startingFrom: 'ଆରମ୍ଭ ମୂଲ୍ୟ', tollExtra: 'ଟୋଲ୍ ଓ ଫୁଡିଂ ଅଲଗା',
+        localNote: (d, k) => `ଆରମ୍ଭ ${inr(d)} ଦିନ ଭଡ଼ା + ତେଲ (୧ ଲି./${k} କି.ମି.)`,
+        toastRoute: (r, m) => `ପୂରଣ ହେଲା: ${r} (${m})`, toastCar: n => `ବଛା ହେଲା: ${n}`, toastSwap: 'ପିକଅପ୍ ଓ ଗନ୍ତବ୍ୟ ଅଦଳବଦଳ ହେଲା',
+        paxFits: (n, m) => `${n} ରେ ସର୍ବାଧିକ ${m} ଜଣ ବସିପାରିବେ।`, paxAny: 'ଆପଣଙ୍କ ଲୋକ ସଂଖ୍ୟା ଅନୁସାରେ ଆମେ ଗାଡ଼ି ଜଣାଇବୁ।',
+        vanQuote: '୧୭-ସିଟର୍ ଭଡ଼ା ପାଇଁ WhatsApp କରନ୍ତୁ—ଆମେ ସବୁଠୁ ଭଲ ରେଟ୍ ଦେବୁ।',
+        defaultEstSub: 'ସଠିକ୍ ଆରମ୍ଭ ଭଡ଼ା ଦେଖିବା ପାଇଁ ରୁଟ୍, ଟ୍ରିପ୍ ଓ ଗାଡ଼ି ବାଛନ୍ତୁ।',
+        confirmNote: 'ଯାତ୍ରା ପୂର୍ବରୁ WhatsApp ରେ ସଠିକ୍ ଭଡ଼ା କନଫର୍ମ କରାଯିବ।'
+      }
+    };
+
+    const SVC_ICONS = [
+      '<path d="M22 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L14 19v-5.5l8 2.5z"/>',
+      '<path d="M3 17h18M5 17l2-7h10l2 7M7 10l2-4h6l2 4"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/>',
+      '<path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/>',
+      '<path d="M7 16l-4-4 4-4M3 12h18M17 8l4 4-4 4"/>',
+      '<circle cx="9" cy="7" r="3"/><circle cx="16" cy="8" r="2.5"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 14a3.5 3.5 0 0 1 3.5 3.5V20"/>',
+      '<path d="M12 3l7 5v12H5V8l7-5zM9 20v-6h6v6"/>',
+      '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>'
+    ];
+
+    const SVG = {
+      sedan: '<svg viewBox="0 0 160 64" role="img" aria-label="Sedan silhouette" fill="none"><path stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" d="M12 44v-8c0-3 2-5 5-6l21-5 17-13h48l19 13 19 5c4 1 6 3 6 6v8H12Z" fill="currentColor" fill-opacity=".14"/><path stroke="currentColor" stroke-width="2" d="M58 24l9-9h31l13 9H58Z"/><circle cx="42" cy="45" r="9" fill="var(--bg)" stroke="currentColor" stroke-width="2.5"/><circle cx="118" cy="45" r="9" fill="var(--bg)" stroke="currentColor" stroke-width="2.5"/><circle cx="42" cy="45" r="3" fill="currentColor"/><circle cx="118" cy="45" r="3" fill="currentColor"/></svg>',
+      suv: '<svg viewBox="0 0 164 64" role="img" aria-label="SUV silhouette" fill="none"><path stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" d="M12 45V32c0-3 2-5 5-6l17-3 11-13h75c4 0 7 2 9 5l8 11 7 2c3 1 5 3 5 6v11H12Z" fill="currentColor" fill-opacity=".14"/><path stroke="currentColor" stroke-width="2" d="M50 24l7-9h28v9H50Zm42 0v-9h27l8 9H92Z"/><circle cx="42" cy="46" r="9.5" fill="var(--bg)" stroke="currentColor" stroke-width="2.5"/><circle cx="122" cy="46" r="9.5" fill="var(--bg)" stroke="currentColor" stroke-width="2.5"/><circle cx="42" cy="46" r="3.2" fill="currentColor"/><circle cx="122" cy="46" r="3.2" fill="currentColor"/></svg>',
+      van: '<svg viewBox="0 0 172 66" role="img" aria-label="Passenger van silhouette" fill="none"><path stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" d="M12 48V20c0-4 3-6 7-6h112l24 21c2 2 3 4 3 7v6H12Z" fill="currentColor" fill-opacity=".14"/><path stroke="currentColor" stroke-width="1.8" d="M22 21h20v12H22Zm26 0h20v12H48Zm26 0h20v12H74Zm26 0h20v12h-20Zm26 0h10l14 12h-24Z"/><circle cx="42" cy="49" r="9" fill="var(--bg)" stroke="currentColor" stroke-width="2.5"/><circle cx="132" cy="49" r="9" fill="var(--bg)" stroke="currentColor" stroke-width="2.5"/><circle cx="42" cy="49" r="3" fill="currentColor"/><circle cx="132" cy="49" r="3" fill="currentColor"/></svg>'
+    };
+
+    let lang = R.lang === 'or' ? 'or' : 'en';
+    let activeQuick = null;
+    let sliderTimers = [];
+    let toastTimer = null;
+
+    const wa = 'https://wa.me/' + C.waPhone, tel = 'tel:+' + C.callPhone;
+    ['wa2', 'wa3'].forEach(i => { $('#' + i).href = wa + '?text=' + encodeURIComponent('Hello EASYRIDE, I want to book a car.') });
+    const shareUrl = location.protocol.startsWith('http') ? location.origin + location.pathname : location.href;
+    $('#share').href = 'https://wa.me/?text=' + encodeURIComponent('Book a car with EASYRIDE in Berhampur: ' + shareUrl);
+    $('#yr').textContent = new Date().getFullYear();
+
+    const P = $('#pax'), D = $('#date'), T = $('#time'), F = $('#f');
+    const iso = d => new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+    D.min = iso(new Date());
+
+    function toast(msg) {
+      const el = $('#toast');
+      el.textContent = msg; el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+    function fmtDate(val) {
+      if (!val) return '';
+      return new Date(val + 'T00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+    }
+    function fmtTime(val) {
+      if (!val) return '';
+      return new Date('1970-01-01T' + val).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true });
+    }
+
+    function detectRoute() {
+      const p = ($('#pickup').value || '').toLowerCase();
+      const d = ($('#dest').value || '').toLowerCase();
+      const both = p + ' ' + d;
+      if (/local|sightseeing|gopalpur|taratarini/.test(d)) return { key: 'local', rev: false };
+      if (/bbsr|bhubaneswar/.test(both)) return { key: 'bbsr', rev: /bbsr|bhubaneswar/.test(p) && !/bbsr|bhubaneswar/.test(d) };
+      if (/puri/.test(both)) return { key: 'puri', rev: /puri/.test(p) && !/puri/.test(d) };
+      if (/visp|vizag|visakhapatnam/.test(both)) return { key: 'visp', rev: /visp|vizag|visakhapatnam/.test(p) && !/visp|vizag|visakhapatnam/.test(d) };
+      return { key: null, rev: false };
+    }
+
+    function getCarObj() {
+      const el = document.querySelector('[name=car]:checked');
+      return el ? CARS.find(x => x.n === el.value) || null : null;
+    }
+
+    function carFromText(c) {
+      const t = TXT[lang];
+      if (c.tier === 's4') return `${t.startingFrom} ${inr(RATES.s4.bbsr)} • ${inr(RATES.s4.km)}/km`;
+      if (c.tier === 's7') return `${t.startingFrom} ${inr(RATES.s7.bbsr)} • ${inr(RATES.s7.km)}/km`;
+      if (c.tier === 'prem') return `${t.startingFrom} ${inr(RATES.prem.bbsr)} (BBSR) • ${inr(RATES.prem.km)}/km`;
+      return '';
+    }
+
+    function updateEstimate() {
+      const t = TXT[lang];
+      const car = getCarObj();
+      const tier = car ? car.tier : 'any';
+      const tripEl = document.querySelector('[name=trip]:checked');
+      const trip = tripEl ? tripEl.value : '';
+      const rt = detectRoute();
+      let main = '', sub = t.confirmNote;
+
+      if (tier === 'van') {
+        main = t.vanQuote;
+      } else if (rt.key === 'local') {
+        if (tier === 's4') main = t.localNote(RATES.s4.localDay, RATES.s4.localKmL);
+        else if (tier === 's7') main = t.localNote(RATES.s7.localDay, RATES.s7.localKmL);
+        else if (tier === 'prem') main = `${t.startingFrom} ${inr(RATES.prem.km)}/km (Thar Roxx)`;
+        else main = `${t.startingFrom} ${inr(RATES.s4.localDay)}/day (4-Seater) • ${inr(RATES.s7.localDay)}/day (7-Seater)`;
+        sub = lang === 'or' ? '୨୮୦ କି.ମି. ଭିତରେ ଲୋକାଲ୍ ଟୁର୍ • ' + t.confirmNote : 'Local tour under 280 km • ' + t.confirmNote;
+      } else if (trip === 'Round trip') {
+        if (tier === 's4') main = `${t.startingFrom} ${inr(RATES.s4.km)}/km`;
+        else if (tier === 's7') main = `${t.startingFrom} ${inr(RATES.s7.km)}/km`;
+        else if (tier === 'prem') main = `${t.startingFrom} ${inr(RATES.prem.km)}/km`;
+        else main = `${t.startingFrom} ${inr(RATES.s4.km)}/km (4-Seater) • ${inr(RATES.s7.km)}/km (7-Seater) • ${inr(RATES.prem.km)}/km (Thar Roxx)`;
+        sub = `Round trip (${t.tollExtra}) • ${t.confirmNote}`;
+      } else if (rt.key === 'bbsr' || rt.key === 'puri' || rt.key === 'visp') {
+        const k = rt.key === 'visp' && rt.rev ? 'vispRev' : rt.key;
+        const p4 = RATES.s4[k], p7 = RATES.s7[k], pp = rt.key === 'bbsr' ? RATES.prem.bbsr : null;
+        if (tier === 's4') main = `${t.startingFrom} ${inr(p4)}`;
+        else if (tier === 's7') main = `${t.startingFrom} ${inr(p7)}`;
+        else if (tier === 'prem') main = pp ? `${t.startingFrom} ${inr(pp)}` : `${t.startingFrom} ${inr(RATES.prem.km)}/km`;
+        else main = `${t.startingFrom} ${inr(p4)} (4-Seater) • ${inr(p7)} (7-Seater)` + (pp ? ` • ${inr(pp)} (Thar Roxx)` : '');
+        sub = (trip === 'One way' ? 'One way • ' : 'One way starting fares • ') + t.confirmNote;
+      } else {
+        if (tier === 's4') main = `${t.startingFrom} ${inr(RATES.s4.bbsr)} • ${inr(RATES.s4.km)}/km`;
+        else if (tier === 's7') main = `${t.startingFrom} ${inr(RATES.s7.bbsr)} • ${inr(RATES.s7.km)}/km`;
+        else if (tier === 'prem') main = `${t.startingFrom} ${inr(RATES.prem.bbsr)} (BBSR) • ${inr(RATES.prem.km)}/km`;
+        else main = `${t.startingFrom} ${inr(RATES.s4.bbsr)} (4-Seater) • ${inr(RATES.s7.bbsr)} (7-Seater) • ${inr(RATES.prem.bbsr)} (Thar Roxx)`;
+        sub = t.defaultEstSub;
+      }
+
+      const box = $('#estBox');
+      if ($('#estVal').textContent !== main) {
+        box.classList.remove('pop'); void box.offsetWidth; box.classList.add('pop');
+      }
+      $('#estVal').textContent = main;
+      $('#estSub').textContent = sub;
+      $('#sideEst').textContent = main;
+    }
+
+    function buildQuickRides() {
+      const t = TXT[lang];
+      const car = getCarObj();
+      const tier = car ? car.tier : 'any';
+      const fromHint = q => {
+        if (q.id === 'local') {
+          if (tier === 's7') return `${t.startingFrom} ${inr(RATES.s7.localDay)}/day`;
+          if (tier === 'prem') return `${t.startingFrom} ${inr(RATES.prem.km)}/km`;
+          return `${t.startingFrom} ${inr(RATES.s4.localDay)}/day`;
+        }
+        if (tier === 's7') return `${t.startingFrom} ${inr(RATES.s7[q.id])}`;
+        if (tier === 'prem') return q.id === 'bbsr' ? `${t.startingFrom} ${inr(RATES.prem.bbsr)}` : `${t.startingFrom} ${inr(RATES.prem.km)}/km`;
+        return `${t.startingFrom} ${inr(RATES.s4[q.id])}`;
+      };
+      $('#quickGrid').innerHTML = QUICK_RIDES.map(q => `
+  <div class="qcard${activeQuick && activeQuick.id === q.id ? ' on' : ''}">
+    <div class="qname">${lang === 'or' ? q.or : q.en}</div>
+    <div class="qfrom num">${fromHint(q)}</div>
+    <div class="qacts">${q.modes.map(m => `<button type="button" class="qbtn${activeQuick && activeQuick.id === q.id && activeQuick.mode === m ? ' on' : ''}" data-qid="${q.id}" data-mode="${m}">${m === 'One way' ? t.oneWay : (q.id === 'local' ? (lang === 'or' ? 'ଦିନ ଟୁର୍' : 'Day tour') : t.roundTrip)}</button>`).join('')}</div>
+  </div>`).join('');
+    }
+
+    $('#quickGrid').onclick = e => {
+      const b = e.target.closest('.qbtn');
+      if (!b) return;
+      const q = QUICK_RIDES.find(x => x.id === b.dataset.qid);
+      if (!q) return;
+      const mode = b.dataset.mode;
+      activeQuick = { id: q.id, mode };
+      $('#pickup').value = q.pickup;
+      $('#dest').value = q.dest;
+      const tripRadio = document.querySelector(`[name=trip][value="${mode}"]`);
+      if (tripRadio) tripRadio.checked = true;
+      buildQuickRides();
+      updateSummary();
+      toast(TXT[lang].toastRoute(lang === 'or' ? q.or : q.en, mode));
+      $('#f').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+
+    $('#swapBtn').onclick = () => {
+      const a = $('#pickup').value, b = $('#dest').value;
+      $('#pickup').value = b; $('#dest').value = a;
+      activeQuick = null;
+      buildQuickRides(); updateSummary();
+      toast(TXT[lang].toastSwap);
+    };
+
+    function buildFares() {
+      const t = TXT[lang], or = lang === 'or';
+      const blocks = [
+        {
+          title: or ? '୪-ସିଟର୍ ସେଡାନ୍ (Dzire)' : '4-Seater Sedan (Dzire)',
+          sub: `${t.startingFrom} • Round trip ${inr(RATES.s4.km)}/km (${t.tollExtra})`,
+          prem: false,
+          routes: [
+            { r: or ? 'ଭୁବନେଶ୍ୱର → ବ୍ରହ୍ମପୁର' : 'Bhubaneswar → Berhampur', p: inr(RATES.s4.bbsr), n: 'One way' },
+            { r: or ? 'ବ୍ରହ୍ମପୁର → ଭୁବନେଶ୍ୱର' : 'Berhampur → Bhubaneswar', p: inr(RATES.s4.bbsr), n: `One way • Round trip: ${inr(RATES.s4.km)}/km (${t.tollExtra})` },
+            { r: or ? 'ବ୍ରହ୍ମପୁର → ପୁରୀ' : 'Berhampur → Puri', p: inr(RATES.s4.puri), n: `One way • Round trip: ${inr(RATES.s4.km)}/km (${t.tollExtra})` },
+            { r: or ? 'ପୁରୀ → ବ୍ରହ୍ମପୁର' : 'Puri → Berhampur', p: inr(RATES.s4.puri), n: 'One way' },
+            { r: or ? 'ବ୍ରହ୍ମପୁର → ବିଶାଖାପାଟଣା' : 'Berhampur → Visakhapatnam', p: inr(RATES.s4.visp), n: `One way • Round trip: ${inr(RATES.s4.km)}/km (${t.tollExtra})` },
+            { r: or ? 'ବିଶାଖାପାଟଣା → ବ୍ରହ୍ମପୁର' : 'Visakhapatnam → Berhampur', p: inr(RATES.s4.vispRev), n: 'One way' }
+          ],
+          localTitle: or ? 'ଲୋକାଲ୍ ଟୁର୍ (୨୮୦ କି.ମି. ଭିତରେ)' : 'Local tour (sightseeing – under 280 km)',
+          localText: t.localNote(RATES.s4.localDay, RATES.s4.localKmL),
+          pickCar: 'Maruti Suzuki Dzire'
+        },
+        {
+          title: or ? '୭-ସିଟର୍ ଗାଡ଼ି (Ertiga / Innova)' : '7-Seater Cars (Ertiga / Innova)',
+          sub: `${t.startingFrom} • Round trip ${inr(RATES.s7.km)}/km (${t.tollExtra})`,
+          prem: false,
+          routes: [
+            { r: or ? 'ଭୁବନେଶ୍ୱର → ବ୍ରହ୍ମପୁର' : 'Bhubaneswar → Berhampur', p: inr(RATES.s7.bbsr), n: 'One way' },
+            { r: or ? 'ବ୍ରହ୍ମପୁର → ଭୁବନେଶ୍ୱର' : 'Berhampur → Bhubaneswar', p: inr(RATES.s7.bbsr), n: `One way • Round trip: ${inr(RATES.s7.km)}/km (${t.tollExtra})` },
+            { r: or ? 'ବ୍ରହ୍ମପୁର → ପୁରୀ' : 'Berhampur → Puri', p: inr(RATES.s7.puri), n: `One way • Round trip: ${inr(RATES.s7.km)}/km (${t.tollExtra})` },
+            { r: or ? 'ପୁରୀ → ବ୍ରହ୍ମପୁର' : 'Puri → Berhampur', p: inr(RATES.s7.puri), n: 'One way' },
+            { r: or ? 'ବ୍ରହ୍ମପୁର → ବିଶାଖାପାଟଣା' : 'Berhampur → Visakhapatnam', p: inr(RATES.s7.visp), n: `One way • Round trip: ${inr(RATES.s7.km)}/km (${t.tollExtra})` },
+            { r: or ? 'ବିଶାଖାପାଟଣା → ବ୍ରହ୍ମପୁର' : 'Visakhapatnam → Berhampur', p: inr(RATES.s7.vispRev), n: 'One way' }
+          ],
+          localTitle: or ? 'ଲୋକାଲ୍ ଟୁର୍ (୨୮୦ କି.ମି. ଭିତରେ)' : 'Local tour (sightseeing – under 280 km)',
+          localText: t.localNote(RATES.s7.localDay, RATES.s7.localKmL),
+          pickCar: 'Maruti Suzuki Ertiga'
+        },
+        {
+          title: or ? 'ପ୍ରିମିୟମ୍ SUV (Mahindra Thar Roxx)' : 'Premium SUV (Mahindra Thar Roxx)',
+          sub: `${t.startingFrom} ${inr(RATES.prem.km)}/km (${t.tollExtra})`,
+          prem: true,
+          routes: [
+            { r: or ? 'ବ୍ରହ୍ମପୁର ↔ ଭୁବନେଶ୍ୱର' : 'Berhampur ↔ Bhubaneswar', p: inr(RATES.prem.bbsr), n: or ? 'ଆରମ୍ଭ ଭଡ଼ା (ପ୍ରିମିୟମ୍ SUV)' : 'Premium SUV trip fare' },
+            { r: or ? 'ଆଉଟଷ୍ଟେସନ୍ / Round trip' : 'Outstation / Round trip', p: inr(RATES.prem.km) + '/km', n: t.tollExtra },
+            { r: or ? 'ପୁରୀ / ବିଶାଖାପାଟଣା / ବିବାହ' : 'Puri / Visakhapatnam / Events', p: inr(RATES.prem.km) + '/km', n: or ? 'WhatsApp ରେ ସଠିକ୍ ଭଡ଼ା ଜାଣନ୍ତୁ' : 'Custom package confirmed on WhatsApp' }
+          ],
+          localTitle: or ? 'ବିଶେଷ ଯାତ୍ରା ପାଇଁ ପ୍ରିମିୟମ୍ SUV' : 'Flagship SUV for special rides',
+          localText: or ? `ଆରମ୍ଭ ${inr(RATES.prem.km)}/କି.ମି. • ବିବାହ, ଲଙ୍ଗ ଡ୍ରାଇଭ୍ ଓ VIP ଯାତ୍ରା` : `Starting from ${inr(RATES.prem.km)}/km • Ideal for weddings, tours & VIP trips`,
+          pickCar: 'Mahindra Thar Roxx'
+        }
+      ];
+      $('#fareList').innerHTML = blocks.map(f => `
+  <article class="fare-card glass spot reveal${f.prem ? ' prem' : ''}">
+    <div class="fare-head">
+      <h3>${f.title}</h3>
+      <p class="mu">${f.sub}</p>
+    </div>
+    <ul class="fare-list">
+      ${f.routes.map(x => `<li><span class="fare-route">${x.r}</span><span class="fare-price">${t.startingFrom} ${x.p}</span><span class="fare-note">${x.n}</span></li>`).join('')}
+    </ul>
+    <div class="fare-local"><strong>${f.localTitle}</strong>${f.localText}</div>
+    <a class="btn ${f.prem ? 'k' : 'p'}" href="#book" data-pick="${f.pickCar}">${t.bookGroup(f.title.split(' (')[0])}</a>
+  </article>`).join('');
+      document.querySelectorAll('[data-pick]').forEach(a => a.onclick = () => {
+        const r = document.querySelector(`[name=car][value="${a.dataset.pick}"]`);
+        if (r) { r.checked = true; pax(); buildQuickRides(); toast(TXT[lang].toastCar(a.dataset.pick)) }
+      });
+    }
+
+    function initSliders() {
+      sliderTimers.forEach(clearInterval); sliderTimers = [];
+      const reduced = matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const boxes = [...document.querySelectorAll('[data-slider]')];
+
+      const loadBox = box => {
+        if (box.dataset.loaded) return;
+        box.dataset.loaded = '1';
+        const track = box.querySelector('.slides'), dots = box.querySelector('.dots');
+        let idx = 0, timer = null, paused = false, visible = true, pending = 0;
+        const okSlides = () => [...track.querySelectorAll('.slide.ok')];
+        const go = n => {
+          const list = okSlides(); if (!list.length) return;
+          idx = (n + list.length) % list.length;
+          track.style.transform = `translateX(-${idx * 100}%)`;
+          dots.querySelectorAll('.dot').forEach((d, k) => d.classList.toggle('on', k === idx));
+        };
+        const stop = () => { if (timer) { clearInterval(timer); timer = null } };
+        const start = () => {
+          stop();
+          if (reduced || paused || !visible || okSlides().length < 2) return;
+          timer = setInterval(() => go(idx + 1), 3600);
+          sliderTimers.push(timer);
+        };
+        const sync = () => {
+          if (pending <= 0) box.classList.remove('loading');
+          const list = okSlides();
+          if (list.length < 2) {
+            stop(); dots.hidden = true; dots.innerHTML = ''; idx = 0;
+            track.style.transform = 'translateX(0)'; return;
+          }
+          dots.hidden = false;
+          dots.innerHTML = list.map((_, k) => `<span class="dot${k === idx ? ' on' : ''}"></span>`).join('');
+          go(idx); start();
+        };
+        const imgs = [...track.querySelectorAll('img[data-src]')];
+        pending = imgs.length;
+        if (!pending) box.classList.remove('loading');
+        imgs.forEach(img => {
+          const slide = img.closest('.slide');
+          const done = () => { pending--; slide.classList.add('ok'); sync() };
+          const fail = () => { pending--; slide.remove(); sync() };
+          img.addEventListener('load', done, { once: true });
+          img.addEventListener('error', fail, { once: true });
+          img.src = img.dataset.src;
+        });
+        box.addEventListener('mouseenter', () => { paused = true; stop() });
+        box.addEventListener('mouseleave', () => { paused = false; start() });
+        box.addEventListener('touchstart', () => { paused = true; stop() }, { passive: true });
+        box.addEventListener('touchend', () => { paused = false; start() }, { passive: true });
+        box._vis = v => { visible = v; v ? start() : stop() };
+      };
+
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) loadBox(e.target);
+            if (e.target._vis) e.target._vis(e.isIntersecting);
+          });
+        }, { rootMargin: '220px 0px' });
+        boxes.forEach(b => io.observe(b));
+      } else {
+        boxes.forEach(loadBox);
+      }
+    }
+
+    function observeReveals() {
+      const els = [...document.querySelectorAll('.reveal:not(.in)')];
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion:reduce)').matches) {
+        els.forEach(el => el.classList.add('in')); return;
+      }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) }
+        });
+      }, { threshold: .06, rootMargin: '0px 0px -20px 0px' });
+      els.forEach(el => io.observe(el));
+    }
+
+    function bindSpotlights() {
+      if (!matchMedia('(hover:hover)').matches) return;
+      document.querySelectorAll('.spot').forEach(el => {
+        if (el.dataset.sp) return;
+        el.dataset.sp = '1';
+        el.addEventListener('pointermove', e => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+    }
+
+    function buildCarsAndPicker() {
+      const t = TXT[lang], or = lang === 'or';
+      const curCar = (document.querySelector('[name=car]:checked') || {}).value || 'Any car';
+      $('#carList').innerHTML = CARS.map((c, i) => `
+  <article class="car glass spot reveal${c.tier === 'prem' ? ' prem' : ''}">
+    <div class="pic loading" data-slider="${i}">
+      ${SVG[c.k]}
+      <div class="slides">${(c.imgs || []).map((src, j) => `<div class="slide"><img data-src="${src}" alt="${c.n} photo ${j + 1}" decoding="async"></div>`).join('')}</div>
+      <div class="dots" aria-hidden="true" hidden></div>
+    </div>
+    <div class="car-meta">
+      <span class="badge${c.tier === 'prem' ? ' prem' : ''}">${or ? c.tOr : c.t}</span>
+      <span class="badge">${t.upTo(c.max)}</span>
+    </div>
+    <h3>${c.n}</h3>
+    ${carFromText(c) ? `<p class="car-fare">${carFromText(c)}</p>` : ''}
+    <p class="mu">${or ? c.dOr : c.d}</p>
+    <a class="btn ${c.tier === 'prem' ? 'k' : 'p'}" href="#book" data-car="${i}">${t.bookThis}</a>
+  </article>`).join('');
+
+      const opt = (v, a, b, on) => `<label class="opt"><input type="radio" name="car" value="${v}"${on ? ' checked' : ''}><span><b>${a}</b><small>${b}</small></span></label>`;
+      $('#carPick').innerHTML = opt('Any car', t.anyCar, t.anyCarSub, curCar === 'Any car') + CARS.map(c => opt(c.n, c.n, t.upTo(c.max), curCar === c.n)).join('');
+
+      document.querySelectorAll('[data-car]').forEach(a => a.onclick = () => {
+        const r = document.querySelectorAll('[name=car]')[+a.dataset.car + 1];
+        if (r) { r.checked = true; pax(); buildQuickRides(); toast(TXT[lang].toastCar(r.value)) }
+      });
+      document.querySelectorAll('[name=car]').forEach(r => r.onchange = () => { pax(); buildQuickRides() });
+      initSliders();
+    }
+
+    function syncChips() {
+      const dest = $('#dest').value.trim().toLowerCase();
+      document.querySelectorAll('#chips .chip').forEach(b => b.classList.toggle('on', b.textContent.toLowerCase() == dest));
+      const now = new Date(), t0 = iso(now), t1 = iso(new Date(now.getTime() + 864e5));
+      document.querySelectorAll('[data-day]').forEach(b => {
+        b.classList.toggle('on', D.value === (+b.dataset.day ? t1 : t0));
+      });
+    }
+
+    function updateSummary() {
+      const t = TXT[lang];
+      const pickup = $('#pickup').value.trim();
+      const dest = $('#dest').value.trim();
+      const carEl = document.querySelector('[name=car]:checked');
+      const car = carEl ? (carEl.value === 'Any car' ? t.anyCar : carEl.value) : t.anyCar;
+      const tripEl = document.querySelector('[name=trip]:checked');
+      const trip = tripEl ? (tripEl.value === 'One way' ? t.oneWay : t.roundTrip) : '';
+      const paxVal = P.value;
+      const paxTxt = paxVal ? (lang === 'or' ? `${paxVal} ଜଣ` : (paxVal + (+paxVal === 1 ? ' person' : ' people'))) : '';
+      const when = [fmtDate(D.value), fmtTime(T.value)].filter(Boolean).join(', ');
+      $('#sPickup').textContent = pickup || t.notEntered;
+      $('#sDest').textContent = dest || t.notEntered;
+      $('#sWhen').textContent = when || t.pickWhen;
+      $('#sCar').textContent = car;
+      $('#sPax').textContent = [paxTxt, trip].filter(Boolean).join(' • ') || t.notSel;
+      syncChips();
+      updateEstimate();
+    }
+
+    function pax() {
+      const t = TXT[lang];
+      const el = document.querySelector('[name=car]:checked');
+      const v = el ? el.value : 'Any car';
+      const c = CARS.find(x => x.n === v), max = c ? c.max : Math.max(...CARS.map(x => x.max)), old = +P.value;
+      P.innerHTML = `<option value="">${t.selPax}</option>` + Array.from({ length: max }, (_, i) => `<option value="${i + 1}">${i + 1}</option>`).join('');
+      P.value = old ? String(Math.min(old, max)) : '';
+      $('#paxNote').textContent = c ? t.paxFits(c.n, max) : t.paxAny;
+      updateSummary();
+    }
+
+    function applyLang() {
+      const t = TXT[lang];
+      R.lang = lang;
+      document.querySelectorAll('[data-i]').forEach(el => {
+        const k = el.dataset.i;
+        if (typeof t[k] === 'string') el.textContent = t[k];
+      });
+      $('#langBtn').textContent = t.langBtn;
+      ['call1', 'call2', 'call3'].forEach(i => { const el = $('#' + i); el.href = tel; el.textContent = t.callPrefix + C.callShow });
+      $('#addr').textContent = lang === 'or' ? C.addrOr : C.addr;
+      $('#pickup').placeholder = t.phPickup;
+      $('#dest').placeholder = t.phDest;
+      $('#name').placeholder = t.phName;
+      $('#mobile').placeholder = t.phMobile;
+      $('#note').placeholder = t.phNote;
+      $('#svcList').innerHTML = t.svcs.map((x, i) => `<li class="glass"><span class="svc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${SVC_ICONS[i % SVC_ICONS.length]}</svg></span><span>${x}</span></li>`).join('');
+      $('#faqList').innerHTML = t.faqs.map(([q, a]) => `<details class="faq glass"><summary>${q}</summary><p>${a}</p></details>`).join('');
+      buildCarsAndPicker();
+      buildFares();
+      buildQuickRides();
+      pax();
+      observeReveals();
+      bindSpotlights();
+      syncOffset();
+    }
+
+    $('#chips').innerHTML = PLACES.map(p => `<button type="button" class="chip">${p}</button>`).join('');
+    $('#chips').onclick = e => {
+      if (e.target.matches('.chip')) { $('#dest').value = e.target.textContent; activeQuick = null; buildQuickRides(); updateSummary(); D.focus() }
+    };
+    document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => {
+      const d = new Date(); d.setDate(d.getDate() + +b.dataset.day); D.value = iso(d); updateSummary();
+    });
+    F.addEventListener('input', e => { if (e.target.id === 'pickup' || e.target.id === 'dest') { activeQuick = null; buildQuickRides() } updateSummary() });
+    F.addEventListener('change', updateSummary);
+    $('#name').value = g('er-n') || ''; $('#mobile').value = g('er-m') || '';
+
+    // send to WhatsApp (always clean English so owner/drivers read consistently)
+    F.onsubmit = e => {
+      e.preventDefault();
+      const f = new FormData(e.target), v = k => (f.get(k) || '').trim();
+      s('er-n', v('name')); s('er-m', v('mobile'));
+      const m = [
+        '*EASYRIDE BOOKING REQUEST*', '',
+        'Name: ' + v('name'),
+        'Mobile: ' + v('mobile'),
+        'Pickup: ' + v('pickup'),
+        'Going to: ' + v('dest'),
+        'Date: ' + fmtDate(v('date')),
+        'Time: ' + fmtTime(v('time')),
+        'Trip: ' + v('trip'),
+        'People: ' + v('pax'),
+        'Car: ' + v('car')
+      ];
+      if (v('note')) m.push('Note: ' + v('note'));
+      const u = wa + '?text=' + encodeURIComponent(m.join('\n'));
+      const isMob = matchMedia('(pointer:coarse)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMob) { location.href = u } else { window.open(u, '_blank', 'noopener') || (location.href = u) }
+    };
+
+    const syncOffset = () => { R.style.scrollPaddingTop = ($('#hdr').offsetHeight + 12) + 'px' };
+    addEventListener('resize', syncOffset);
+
+    // language + theme + text size
+    $('#langBtn').onclick = () => { lang = lang === 'en' ? 'or' : 'en'; s('er-l', lang); applyLang() };
+    const th = () => {
+      const dark = R.dataset.theme === 'dark';
+      $('#theme').textContent = dark ? '☀ Light' : '☾ Dark';
+      $('#tc').content = dark ? '#050812' : '#f4f7fc';
+    }; th();
+    $('#theme').onclick = () => { R.dataset.theme = R.dataset.theme === 'dark' ? 'light' : 'dark'; s('er-t', R.dataset.theme); th() };
+    const FS_MIN = 87.5, FS_MAX = 125;
+    let fs = Math.min(FS_MAX, Math.max(FS_MIN, +(g('er-f') || FS_MIN)));
+    R.style.fontSize = fs + '%';
+    const size = d => { fs = Math.min(FS_MAX, Math.max(FS_MIN, fs + d)); R.style.fontSize = fs + '%'; s('er-f', fs); syncOffset() };
+    $('#fm').onclick = () => size(-12.5); $('#fp').onclick = () => size(12.5);
+
+    applyLang();
+  </script>
+</body>
+
+</html>
